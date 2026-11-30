@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9e9559c4.css",
+    "main.js": "/static/js/main.c669a167.js",
+    "static/media/proj-burullus.png": "/static/media/proj-burullus.735fc198d92609bee5b8.png",
+    "static/media/proj-zed.png": "/static/media/proj-zed.997f416ba2cb9d60ad9e.png",
+    "static/media/nasa.png": "/static/media/nasa.4781bf36b63778fb89a8.png",
+    "static/media/proj-agency.png": "/static/media/proj-agency.293799498a6e7cdcafd7.png",
+    "static/media/كرتون (2).png": "/static/media/كرتون (2).a2559011970a717ec5e4.png",
+    "static/media/جيوماتكس.jpeg": "/static/media/جيوماتكس.1b395d6c5d6044d404ea.jpeg",
+    "static/media/proj-anatomy.png": "/static/media/proj-anatomy.bf8482b7b60ae709e83e.png",
+    "static/media/مغمض.png": "/static/media/مغمض.e1d78d7630ce57c7633b.png",
+    "static/media/مكشر.png": "/static/media/مكشر.f5397fafc9a008ab16de.png",
+    "static/media/proj-elrawi.png": "/static/media/proj-elrawi.60a901d221073ab81351.png",
+    "static/media/بضحك.png": "/static/media/بضحك.993526f2dfcc6dbbd7dc.png",
+    "static/media/myphoto.png": "/static/media/myphoto.f74b941b1ced9517eb66.png",
+    "static/media/proj-medical.png": "/static/media/proj-medical.39dedb90a598165799f7.png",
+    "static/media/proj-crypto.png": "/static/media/proj-crypto.dc186fbd200545036d2a.png",
+    "static/media/proj-weather.png": "/static/media/proj-weather.1de0052a6a9d6fad31a5.png",
+    "static/media/proj-floods.png": "/static/media/proj-floods.54aef201bf535f7396bd.png",
+    "static/media/ceritiva.jpeg": "/static/media/ceritiva.e889f898c2553f0e717f.jpeg",
+    "static/media/proj-nasa.png": "/static/media/proj-nasa.c4c7b53f67787f6f6304.png",
+    "static/media/proj-calculator.png": "/static/media/proj-calculator.34cda8a7ab3095c80528.png",
+    "static/media/new.png": "/static/media/new.227663d8024fd077b872.png",
+    "static/media/proj-astronaut.png": "/static/media/proj-astronaut.b3886ca2c8c300517869.png",
+    "index.html": "/index.html",
+    "main.9e9559c4.css.map": "/static/css/main.9e9559c4.css.map",
+    "main.c669a167.js.map": "/static/js/main.c669a167.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e9559c4.css",
+    "static/js/main.c669a167.js"
+  ]
+}
